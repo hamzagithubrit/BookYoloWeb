@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "plan": "deep-analysis",
+  "model": "gpt-4o",
+  "results": {
+    "realityScore": 82,
+    "tagline": "Solid choice with detailed analysis revealing both strengths and areas of caution",
+    "parameters": {
+      "reviewBiasAuthenticity": {
+        "score": 85,
+        "weight": 0.5,
+        "factors": [
+          "Authentic review patterns detected",
+          "Varied language and detail levels",
+          "Consistent sentiment across time periods",
+          "No obvious bot-generated content"
+        ]
+      },
+      "listingOversellExpectationGap": {
+        "score": 78,
+        "weight": 0.4,
+        "factors": [
+          "Photos appear accurate to descriptions",
+          "Some amenities may be slightly exaggerated",
+          "Pricing aligns with market rates",
+          "Location description is accurate"
+        ]
+      },
+      "hostBehavior": {
+        "score": 88,
+        "weight": 0.1,
+        "factors": [
+          "High response rate (98%)",
+          "Superhost status maintained",
+          "Good cancellation policy",
+          "Consistent communication quality"
+        ]
+      }
+    },
+    "topRedFlags": [
+      "Some noise complaints in recent reviews",
+      "Cleaning fee is higher than area average",
+      "A few guests reported slow response times during issues"
+    ],
+    "reviewVolumeComment": "Good review volume with 127 reviews over 2 years, providing reliable data for analysis.",
+    "bookingRatioComment": "Booking ratio of 0.73 indicates healthy demand without overselling concerns."
+  },
+  "metadata": {
+    "scanDate": "2024-01-15T10:30:00Z",
+    "listingId": "123456",
+    "cached": false
+  }
+} 

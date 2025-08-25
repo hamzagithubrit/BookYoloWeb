@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "plan": "free",
+  "model": "gpt-3.5-turbo",
+  "results": {
+    "realityScore": 78,
+    "tagline": "Generally trustworthy with minor concerns",
+    "reviewSummary": "The reviews show a mix of positive experiences with some consistent complaints about noise levels and cleaning fees. Most guests found the location convenient and the host responsive.",
+    "notableHighlights": [
+      "Great central location",
+      "Host responds quickly to messages",
+      "Clean and well-maintained property"
+    ],
+    "potentialRedFlags": [
+      "Some reviews mention noise from street",
+      "Cleaning fee is higher than average",
+      "A few guests reported communication issues"
+    ]
+  },
+  "metadata": {
+    "scanDate": "2024-01-15T10:30:00Z",
+    "listingId": "123456",
+    "cached": false
+  }
+} 
